@@ -1,0 +1,249 @@
+[
+  {
+    "id": "flow_tab",
+    "type": "tab",
+    "label": "Invernadero",
+    "disabled": false,
+    "info": ""
+  },
+  {
+    "id": "broker_local",
+    "type": "mqtt-broker",
+    "name": "Mosquitto local",
+    "broker": "localhost",
+    "port": "1883",
+    "clientid": "node-red-invernadero",
+    "autoConnect": true,
+    "usetls": false,
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true
+  },
+  {
+    "id": "mqtt_in",
+    "type": "mqtt in",
+    "z": "flow_tab",
+    "name": "Sensores",
+    "topic": "invernadero/sensores",
+    "qos": "0",
+    "datatype": "json",
+    "broker": "broker_local",
+    "x": 160,
+    "y": 120,
+    "wires": [
+      [
+        "fn_separar"
+      ]
+    ]
+  },
+  {
+    "id": "fn_separar",
+    "type": "function",
+    "z": "flow_tab",
+    "name": "Separar valores",
+    "func": "const d = msg.payload;\nreturn [\n  {topic:'Temperatura', payload: d.temperatura},\n  {topic:'Humedad ambiental', payload: d['humedad-ambiental']},\n  {topic:'Humedad suelo', payload: d['humedad-suelo']},\n  {topic:'Índice UV', payload: d['indice-uv']}\n];",
+    "outputs": 4,
+    "x": 380,
+    "y": 120,
+    "wires": [
+      [
+        "g_temp",
+        "ch_ambiente"
+      ],
+      [
+        "g_hum",
+        "ch_ambiente"
+      ],
+      [
+        "g_suelo"
+      ],
+      [
+        "g_uv"
+      ]
+    ]
+  },
+  {
+    "id": "tab_inv",
+    "type": "ui_tab",
+    "name": "Invernadero",
+    "icon": "dashboard",
+    "order": 1,
+    "disabled": false,
+    "hidden": false
+  },
+  {
+    "id": "grp_amb",
+    "type": "ui_group",
+    "name": "Ambiente",
+    "tab": "tab_inv",
+    "order": 1,
+    "disp": true,
+    "width": "12",
+    "collapse": false
+  },
+  {
+    "id": "grp_cam",
+    "type": "ui_group",
+    "name": "Cámara",
+    "tab": "tab_inv",
+    "order": 2,
+    "disp": true,
+    "width": "12",
+    "collapse": false
+  },
+  {
+    "id": "g_temp",
+    "type": "ui_gauge",
+    "z": "flow_tab",
+    "name": "",
+    "group": "grp_amb",
+    "order": 1,
+    "width": "3",
+    "height": "3",
+    "gtype": "gage",
+    "title": "Temperatura",
+    "label": "°C",
+    "format": "{{value}}",
+    "min": 0,
+    "max": 50,
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "x": 640,
+    "y": 60,
+    "wires": []
+  },
+  {
+    "id": "g_hum",
+    "type": "ui_gauge",
+    "z": "flow_tab",
+    "name": "",
+    "group": "grp_amb",
+    "order": 2,
+    "width": "3",
+    "height": "3",
+    "gtype": "gage",
+    "title": "Humedad ambiental",
+    "label": "%",
+    "format": "{{value}}",
+    "min": 0,
+    "max": 100,
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "x": 640,
+    "y": 120,
+    "wires": []
+  },
+  {
+    "id": "g_suelo",
+    "type": "ui_gauge",
+    "z": "flow_tab",
+    "name": "",
+    "group": "grp_amb",
+    "order": 3,
+    "width": "3",
+    "height": "3",
+    "gtype": "gage",
+    "title": "Humedad suelo (relativa)",
+    "label": "%",
+    "format": "{{value}}",
+    "min": 0,
+    "max": 100,
+    "colors": [
+      "#ca3838",
+      "#e6e600",
+      "#00b500"
+    ],
+    "x": 640,
+    "y": 180,
+    "wires": []
+  },
+  {
+    "id": "g_uv",
+    "type": "ui_gauge",
+    "z": "flow_tab",
+    "name": "",
+    "group": "grp_amb",
+    "order": 4,
+    "width": "3",
+    "height": "3",
+    "gtype": "gage",
+    "title": "Índice UV (no calibrado)",
+    "label": "",
+    "format": "{{value}}",
+    "min": 0,
+    "max": 12,
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "x": 640,
+    "y": 240,
+    "wires": []
+  },
+  {
+    "id": "ch_ambiente",
+    "type": "ui_chart",
+    "z": "flow_tab",
+    "name": "",
+    "group": "grp_amb",
+    "order": 5,
+    "width": "12",
+    "height": "6",
+    "label": "Historial (última hora)",
+    "chartType": "line",
+    "legend": "true",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "Esperando datos",
+    "dot": false,
+    "ymin": "",
+    "ymax": "",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "colors": [
+      "#0094CE",
+      "#FF7F0E",
+      "#2CA02C",
+      "#D62728"
+    ],
+    "action": "append",
+    "pointShape": "circle",
+    "pointRadius": 2,
+    "showLegend": true,
+    "x": 640,
+    "y": 320,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "tpl_cam",
+    "type": "ui_template",
+    "z": "flow_tab",
+    "group": "grp_cam",
+    "name": "",
+    "order": 1,
+    "width": "12",
+    "height": "8",
+    "format": "<img id=\"cam\" alt=\"Cámara del invernadero\" style=\"width:100%;max-width:640px\">\n<script>\n  document.getElementById('cam').src = 'http://' + location.hostname + ':8080/stream';\n</script>",
+    "storeOutMessages": false,
+    "fwdInMessages": false,
+    "resendOnRefresh": false,
+    "templateScope": "local",
+    "x": 640,
+    "y": 420,
+    "wires": [
+      []
+    ]
+  }
+]

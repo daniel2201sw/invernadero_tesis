@@ -1,0 +1,210 @@
+split,clase,origen,destino
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_55_28_Pro.jpg,dataset/train/menta/WIN_20261125_17_55_28_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_55_45_Pro.jpg,dataset/train/menta/WIN_20261125_17_55_45_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_55_55_Pro.jpg,dataset/train/menta/WIN_20261125_17_55_55_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_56_08_Pro.jpg,dataset/train/menta/WIN_20261125_17_56_08_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_56_20_Pro.jpg,dataset/train/menta/WIN_20261125_17_56_20_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_56_40_Pro.jpg,dataset/train/menta/WIN_20261125_17_56_40_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_56_50_Pro.jpg,dataset/train/menta/WIN_20261125_17_56_50_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_56_59_Pro.jpg,dataset/train/menta/WIN_20261125_17_56_59_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_57_09_Pro.jpg,dataset/train/menta/WIN_20261125_17_57_09_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_57_23_Pro.jpg,dataset/train/menta/WIN_20261125_17_57_23_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_57_45_Pro.jpg,dataset/train/menta/WIN_20261125_17_57_45_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_57_56_Pro.jpg,dataset/train/menta/WIN_20261125_17_57_56_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_17_58_13_Pro.jpg,dataset/train/menta/WIN_20261125_17_58_13_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_10_51_Pro.jpg,dataset/train/menta/WIN_20261125_18_10_51_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_10_52_Pro.jpg,dataset/train/menta/WIN_20261125_18_10_52_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_06_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_06_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_25_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_25_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_26_Pro (2).jpg,dataset/train/menta/WIN_20261125_18_11_26_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_26_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_26_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_48_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_48_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_53_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_53_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_57_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_57_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_58_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_58_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_18_11_59_Pro.jpg,dataset/train/menta/WIN_20261125_18_11_59_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_14_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_28_14_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_14_Pro.jpg,dataset/train/menta/WIN_20261125_23_28_14_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_15_Pro.jpg,dataset/train/menta/WIN_20261125_23_28_15_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_38_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_28_38_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_38_Pro (3).jpg,dataset/train/menta/WIN_20261125_23_28_38_Pro_3.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_38_Pro.jpg,dataset/train/menta/WIN_20261125_23_28_38_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_39_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_28_39_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_28_39_Pro.jpg,dataset/train/menta/WIN_20261125_23_28_39_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_38_40_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_38_40_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_38_40_Pro.jpg,dataset/train/menta/WIN_20261125_23_38_40_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_38_41_Pro.jpg,dataset/train/menta/WIN_20261125_23_38_41_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_11_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_11_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_12_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_39_12_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_12_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_12_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_30_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_39_30_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_30_Pro (3).jpg,dataset/train/menta/WIN_20261125_23_39_30_Pro_3.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_30_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_30_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_31_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_39_31_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_31_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_31_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_50_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_50_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_51_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_51_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_52_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_52_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_39_53_Pro.jpg,dataset/train/menta/WIN_20261125_23_39_53_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_11_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_40_11_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_11_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_11_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_12_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_12_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_20_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_20_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_21_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_40_21_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_21_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_21_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_27_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_40_27_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_27_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_27_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_31_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_31_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_32_Pro (2).jpg,dataset/train/menta/WIN_20261125_23_40_32_Pro_2.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_32_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_32_Pro.jpg
+train,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_33_Pro.jpg,dataset/train/menta/WIN_20261125_23_40_33_Pro.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_51_Pro.jpg,dataset/val/menta/WIN_20261125_23_40_51_Pro.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_52_Pro (2).jpg,dataset/val/menta/WIN_20261125_23_40_52_Pro_2.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_40_52_Pro.jpg,dataset/val/menta/WIN_20261125_23_40_52_Pro.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_05_Pro.jpg,dataset/val/menta/WIN_20261125_23_41_05_Pro.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_06_Pro (2).jpg,dataset/val/menta/WIN_20261125_23_41_06_Pro_2.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_06_Pro.jpg,dataset/val/menta/WIN_20261125_23_41_06_Pro.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_11_Pro (2).jpg,dataset/val/menta/WIN_20261125_23_41_11_Pro_2.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_11_Pro (3).jpg,dataset/val/menta/WIN_20261125_23_41_11_Pro_3.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_11_Pro.jpg,dataset/val/menta/WIN_20261125_23_41_11_Pro.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_43_Pro (2).jpg,dataset/val/menta/WIN_20261125_23_41_43_Pro_2.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_43_Pro.jpg,dataset/val/menta/WIN_20261125_23_41_43_Pro.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_44_Pro (2).jpg,dataset/val/menta/WIN_20261125_23_41_44_Pro_2.jpg
+val,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_44_Pro.jpg,dataset/val/menta/WIN_20261125_23_41_44_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_41_45_Pro.jpg,dataset/test/menta/WIN_20261125_23_41_45_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_05_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_05_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_07_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_07_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_10_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_10_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_20_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_20_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_21_Pro (2).jpg,dataset/test/menta/WIN_20261125_23_42_21_Pro_2.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_21_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_21_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_38_Pro (2).jpg,dataset/test/menta/WIN_20261125_23_42_38_Pro_2.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_38_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_38_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_39_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_39_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_46_Pro (2).jpg,dataset/test/menta/WIN_20261125_23_42_46_Pro_2.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_46_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_46_Pro.jpg
+test,menta,/mnt/user-data/uploads/tesis/fotos de menta/WIN_20261125_23_42_47_Pro.jpg,dataset/test/menta/WIN_20261125_23_42_47_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_17_59_27_Pro.jpg,dataset/train/no_menta/WIN_20261125_17_59_27_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_17_59_28_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_17_59_28_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_17_59_28_Pro.jpg,dataset/train/no_menta/WIN_20261125_17_59_28_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_17_59_29_Pro.jpg,dataset/train/no_menta/WIN_20261125_17_59_29_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_17_59_30_Pro.jpg,dataset/train/no_menta/WIN_20261125_17_59_30_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_17_59_31_Pro.jpg,dataset/train/no_menta/WIN_20261125_17_59_31_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_22_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_22_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_24_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_24_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_25_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_25_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_35_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_00_35_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_35_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_35_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_44_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_44_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_45_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_00_45_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_45_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_45_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_54_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_54_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_00_55_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_00_55_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_01_04_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_01_04_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_01_04_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_01_04_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_01_13_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_01_13_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_01_13_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_01_13_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_18_01_55_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_01_55_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_18_01_56_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_01_56_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_18_01_56_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_01_56_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_18_01_57_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_01_57_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_18_01_58_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_01_58_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_05_48_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_05_48_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_05_48_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_05_48_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_05_49_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_05_49_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_05_50_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_05_50_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_05_53_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_05_53_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_06_14_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_06_14_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_06_14_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_06_14_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_06_15_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_06_15_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_06_38_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_06_38_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_06_39_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_06_39_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_06_39_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_06_39_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_07_03_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_07_03_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_07_04_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_07_04_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_07_04_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_07_04_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_17_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_08_17_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_18_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_08_18_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_18_Pro (3).jpg,dataset/train/no_menta/WIN_20261125_18_08_18_Pro_3.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_18_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_08_18_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_19_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_08_19_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_46_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_08_46_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_46_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_08_46_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_47_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_08_47_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_08_48_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_08_48_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_09_09_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_18_09_09_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_09_09_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_09_09_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_18_09_10_Pro.jpg,dataset/train/no_menta/WIN_20261125_18_09_10_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_13_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_13_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_14_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_29_14_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_14_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_14_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_15_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_29_15_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_15_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_15_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_16_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_29_16_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_16_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_16_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_18_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_18_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_19_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_19_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/inv vacio/WIN_20261125_23_29_20_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_20_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_29_35_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_29_35_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_29_35_Pro (3).jpg,dataset/train/no_menta/WIN_20261125_23_29_35_Pro_3.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_29_35_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_35_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_29_42_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_29_42_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_29_42_Pro (3).jpg,dataset/train/no_menta/WIN_20261125_23_29_42_Pro_3.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_29_42_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_42_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_29_43_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_29_43_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_18_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_30_18_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_18_Pro (3).jpg,dataset/train/no_menta/WIN_20261125_23_30_18_Pro_3.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_18_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_18_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_19_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_30_19_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_19_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_19_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_24_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_30_24_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_24_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_24_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_28_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_28_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_36_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_30_36_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_36_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_36_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_55_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_30_55_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_55_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_55_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_56_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_30_56_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_56_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_56_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_57_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_57_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_30_58_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_30_58_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_31_38_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_31_38_Pro_2.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_31_38_Pro.jpg,dataset/train/no_menta/WIN_20261125_23_31_38_Pro.jpg
+train,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_31_39_Pro (2).jpg,dataset/train/no_menta/WIN_20261125_23_31_39_Pro_2.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_31_39_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_31_39_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_31_41_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_31_41_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_32_41_Pro (2).jpg,dataset/val/no_menta/WIN_20261125_23_32_41_Pro_2.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_32_41_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_32_41_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_32_42_Pro (2).jpg,dataset/val/no_menta/WIN_20261125_23_32_42_Pro_2.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_32_42_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_32_42_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_32_43_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_32_43_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_34_27_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_34_27_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_34_29_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_34_29_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_34_58_Pro (2).jpg,dataset/val/no_menta/WIN_20261125_23_34_58_Pro_2.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_34_58_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_34_58_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_34_59_Pro (2).jpg,dataset/val/no_menta/WIN_20261125_23_34_59_Pro_2.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_34_59_Pro (3).jpg,dataset/val/no_menta/WIN_20261125_23_34_59_Pro_3.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_34_59_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_34_59_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_00_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_35_00_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_27_Pro (2).jpg,dataset/val/no_menta/WIN_20261125_23_35_27_Pro_2.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_27_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_35_27_Pro.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_28_Pro (2).jpg,dataset/val/no_menta/WIN_20261125_23_35_28_Pro_2.jpg
+val,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_28_Pro.jpg,dataset/val/no_menta/WIN_20261125_23_35_28_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_34_Pro (2).jpg,dataset/test/no_menta/WIN_20261125_23_35_34_Pro_2.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_34_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_35_34_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_35_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_35_35_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_35_37_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_35_37_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_35_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_36_35_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_36_Pro (2).jpg,dataset/test/no_menta/WIN_20261125_23_36_36_Pro_2.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_36_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_36_36_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_37_Pro (2).jpg,dataset/test/no_menta/WIN_20261125_23_36_37_Pro_2.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_37_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_36_37_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_43_Pro (2).jpg,dataset/test/no_menta/WIN_20261125_23_36_43_Pro_2.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_43_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_36_43_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_44_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_36_44_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_36_55_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_36_55_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_37_07_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_37_07_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_37_08_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_37_08_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_37_18_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_37_18_Pro.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_37_19_Pro (2).jpg,dataset/test/no_menta/WIN_20261125_23_37_19_Pro_2.jpg
+test,no_menta,/mnt/user-data/uploads/tesis/no menta/WIN_20261125_23_37_19_Pro.jpg,dataset/test/no_menta/WIN_20261125_23_37_19_Pro.jpg

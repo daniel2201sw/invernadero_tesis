@@ -1,0 +1,163 @@
+[
+  {
+    "id": "grp_manual",
+    "type": "ui_group",
+    "name": "Control manual (experimental)",
+    "tab": "tab_inv",
+    "order": 3,
+    "disp": true,
+    "width": "6",
+    "collapse": false
+  },
+  {
+    "id": "btn_regar",
+    "type": "ui_button",
+    "name": "",
+    "group": "grp_manual",
+    "order": 1,
+    "width": "2",
+    "height": "1",
+    "passthru": false,
+    "label": "Regar",
+    "tooltip": "Activa la bomba durante el tiempo de riego configurado",
+    "color": "",
+    "bgcolor": "#2E7D32",
+    "className": "",
+    "icon": "opacity",
+    "payload": "{\"accion\":\"regar\"}",
+    "payloadType": "json",
+    "topic": "invernadero/comandos",
+    "topicType": "str",
+    "x": 160,
+    "y": 520,
+    "wires": [
+      [
+        "mqtt_cmd"
+      ]
+    ]
+  },
+  {
+    "id": "btn_ventilar",
+    "type": "ui_button",
+    "name": "",
+    "group": "grp_manual",
+    "order": 2,
+    "width": "2",
+    "height": "1",
+    "passthru": false,
+    "label": "Ventilar 30 s",
+    "tooltip": "Enciende el ventilador; se apaga solo a los 30 s",
+    "color": "",
+    "bgcolor": "#0277BD",
+    "className": "",
+    "icon": "toys",
+    "payload": "{\"accion\":\"ventilar\"}",
+    "payloadType": "json",
+    "topic": "invernadero/comandos",
+    "topicType": "str",
+    "x": 170,
+    "y": 570,
+    "wires": [
+      [
+        "mqtt_cmd"
+      ]
+    ]
+  },
+  {
+    "id": "btn_vent_off",
+    "type": "ui_button",
+    "name": "",
+    "group": "grp_manual",
+    "order": 3,
+    "width": "2",
+    "height": "1",
+    "passthru": false,
+    "label": "Apagar ventilador",
+    "tooltip": "Detiene el ventilador antes de tiempo",
+    "color": "",
+    "bgcolor": "#C62828",
+    "className": "",
+    "icon": "stop",
+    "payload": "{\"accion\":\"ventilador_off\"}",
+    "payloadType": "json",
+    "topic": "invernadero/comandos",
+    "topicType": "str",
+    "x": 180,
+    "y": 620,
+    "wires": [
+      [
+        "mqtt_cmd"
+      ]
+    ]
+  },
+  {
+    "id": "mqtt_cmd",
+    "type": "mqtt out",
+    "name": "Comandos",
+    "topic": "invernadero/comandos",
+    "qos": "0",
+    "retain": "false",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "broker_local",
+    "x": 420,
+    "y": 570,
+    "wires": []
+  },
+  {
+    "id": "mqtt_act",
+    "type": "mqtt in",
+    "name": "Estado actuadores",
+    "topic": "invernadero/actuadores",
+    "qos": "0",
+    "datatype": "json",
+    "broker": "broker_local",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 170,
+    "y": 690,
+    "wires": [
+      [
+        "fn_act"
+      ]
+    ]
+  },
+  {
+    "id": "fn_act",
+    "type": "function",
+    "name": "Formatear estado",
+    "func": "const d = msg.payload;\nmsg.payload = 'Bomba: ' + String(d.bomba || '-').toUpperCase() + '   ·   Ventilador: ' + String(d.ventilador || '-').toUpperCase();\nreturn msg;",
+    "outputs": 1,
+    "x": 400,
+    "y": 690,
+    "wires": [
+      [
+        "txt_act"
+      ]
+    ]
+  },
+  {
+    "id": "txt_act",
+    "type": "ui_text",
+    "group": "grp_manual",
+    "order": 4,
+    "width": "6",
+    "height": "1",
+    "name": "",
+    "label": "",
+    "format": "{{msg.payload}}",
+    "layout": "row-center",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#1B5E20",
+    "x": 620,
+    "y": 690,
+    "wires": []
+  }
+]

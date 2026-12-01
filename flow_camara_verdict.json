@@ -1,0 +1,55 @@
+[
+  {
+    "id": "mqtt_planta",
+    "type": "mqtt in",
+    "name": "Planta",
+    "topic": "invernadero/planta",
+    "qos": "0",
+    "datatype": "json",
+    "broker": "broker_local",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 160,
+    "y": 900,
+    "wires": [
+      [
+        "fn_planta"
+      ]
+    ]
+  },
+  {
+    "id": "fn_planta",
+    "type": "function",
+    "name": "Formatear clasificación",
+    "func": "const d = msg.payload;\nconst etiqueta = String(d.planta || '-').replace('_', ' ').toUpperCase();\nmsg.payload = etiqueta + '  ·  ' + Number(d.confianza || 0).toFixed(1) + ' % de confianza';\nreturn msg;",
+    "outputs": 1,
+    "x": 400,
+    "y": 900,
+    "wires": [
+      [
+        "txt_planta"
+      ]
+    ]
+  },
+  {
+    "id": "txt_planta",
+    "type": "ui_text",
+    "group": "grp_cam",
+    "order": 0,
+    "width": "12",
+    "height": "1",
+    "name": "",
+    "label": "",
+    "format": "{{msg.payload}}",
+    "layout": "row-center",
+    "style": true,
+    "font": "",
+    "fontSize": 24,
+    "color": "#00E676",
+    "x": 640,
+    "y": 900,
+    "wires": []
+  }
+]

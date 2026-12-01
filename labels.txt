@@ -1,0 +1,2 @@
+0 menta
+1 no_menta
